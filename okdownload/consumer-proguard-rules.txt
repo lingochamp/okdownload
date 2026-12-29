@@ -1,0 +1,2 @@
+# FindBugs annotations are only needed at compile time.
+-dontwarn edu.umd.cs.findbugs.annotations.SuppressFBWarnings
